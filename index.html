@@ -1,35 +1,64 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 	<head>
-		<title>Home - Colin Ye</title>
-		<link rel = "stylesheet" href = "styles.css">
+		<title>Colin Ye</title>
+		<link rel="stylesheet" href="styles.css">
+		<link rel="icon" type="image/png" href="images/favicon.png">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	</head>
 
 	<body>
-		<div class = "nav-bar-site">
+		<header>
 			<div class = "nav-bar">
-				<div style="display: flex; width: min-content; align-items: center; gap: 15px; padding: 15px 25px; border: 1px solid #888;">
-    					<a href="https://webring.skule.ca/#https://colinye.tech?nav=prev" style="color: #333; text-decoration: none; font-size: 1.5rem;">&#x2190</a>
-					<a href="https://webring.skule.ca/#https://colinye.tech" target="_blank">
-						<img src="https://webring.skule.ca/img/icon.svg" alt="SKULE WebRing" style="width: 32px; height: 32px;"/>
-					</a>
-					<a href="https://webring.skule.ca/#https://colinye.tech?nav=next" style="color: #333; text-decoration: none; font-size: 1.5rem;">&#x2192</a>
-				</div>
-
-				<ul>
-					<div class = "nav-bar-item">
-						<li><a href = "https://colinye.tech">Home</a></li>
-						<li><a>Research</a></li>
-						<li><a>Blog</a></li>
+				<nav>
+					<h1 id="page-title">Colin Ye</h1>
+					<div style="display: flex; width: min-content; align-items: center; gap: 15px; padding: 15px 25px;">
+						<a href="https://webring.skule.ca/#https://colinye.tech?nav=prev" style="color: #333; text-decoration: none; font-size: 1.5rem;">&#x2190</a>
+						<a href="https://webring.skule.ca/#https://colinye.tech" target="_blank">
+							<img src="https://webring.skule.ca/img/icon.svg" alt="SKULE WebRing" style="width: 32px; height: 32px;"/>
+						</a>
+						<a href="https://webring.skule.ca/#https://colinye.tech?nav=next" style="color: #333; text-decoration: none; font-size: 1.5rem;">&#x2192</a>
 					</div>
-				</ul>
+				</nav>
+				
+				<nav id="nav-links">
+					<a href = "index.html">Home</a>
+					<a>Projects</a>
+					<a>Blog</a>
+				</nav>
+			</div>
+		</header>
+
+		<main>
+			<div id="two-column">
+				<div>
+					<h2>About Me</h2>
+				</div>
+				<div>
+					<h2>Updates</h2>
+
+					<div id="updates">
+						<a href="projects/research_2023.html">
+							<img src="images/research_fellowship.png">
+							<div class="update-text">
+								<div class="update-header">
+									<h3>PTC Mode Choice Model</h3>
+									<h3>05/2025 - 08/2025</h3>
+								</div>
+								<p>I did research under Prof. Eric Miller in the summer of 2025. I analyzed PTC usage in the GTHA and developed a mode choice model for GTAModel.</p>
+							</div>
+						</a>
+					</div>
+				</div>
 			</div>
 
-			<div class = "main-column">
-				<h2>Colin Ye</h2>
-				<p><strong>Note:</strong> This website is in development and is not optimized for mobile devices.</p>
+			<p><strong>Note:</strong> This website is in development and is not optimized for mobile devices.</p>
 
-				<p>I check my email regularly at <a href = "mailto:colinye@outlook.com">colinye@outlook.com</a>.</p>
-			</div>
-		</div>
+			<p>I check my email regularly at <a href = "mailto:colinye@outlook.com">colinye@outlook.com</a>.</p>
+		</main>
 	</body>
 </html>
